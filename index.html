@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Ivy 💝</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Floating background elements -->
+    <div class="floating-bg">
+        <div class="float-shape" style="width: 100px; height: 100px; background: #ffb3d9; top: 10%; left: 8%;"></div>
+        <div class="float-shape" style="width: 80px; height: 80px; background: #c8b7ff; top: 75%; left: 82%;"></div>
+        <div class="float-shape" style="width: 120px; height: 120px; background: #b4e7ff; top: 45%; left: 5%;"></div>
+        <div class="float-shape" style="width: 70px; height: 70px; background: #ffd3e1; top: 15%; left: 78%;"></div>
+    </div>
+
+    <!-- Main content -->
+    <div class="container">
+        <div class="envelope-wrapper" id="envelopeWrapper">
+            <!-- Envelope closed state -->
+            <div class="envelope-closed" id="envelopeClosed">
+                <div class="envelope-body">
+                    <div class="envelope-flap"></div>
+                    <div class="envelope-text">For Ivy 💌</div>
+                    <div class="envelope-hint">Click to open</div>
+                </div>
+            </div>
+
+            <!-- Letter open state -->
+            <div class="letter-open" id="letterOpen" style="display: none;">
+                <div class="letter-card">
+                    <button class="close-btn" id="closeBtn">←</button>
+                    
+                    <h1 class="letter-title">Happy Birthday, Ivy! 🎉</h1>
+                    
+                    <div class="letter-body">
+                        <p class="greeting">Dear Ivy,</p>
+                        
+                        <p class="text">
+                            I wanted to tell you just how special you are to all of us.
+                            You kindness, your laughter, and your heart makes everyones in your streams lives better.
+                            You have this way of making people feel valued & seen in your stream.
+                        </p>
+                        
+                        <p class="text">
+                            You mean so much to all of us in your stream community.
+                            You inspire all of us to be better, kinder, and more authentic versions of ourselves.
+                        </p>
+                        
+                        <p class="text">
+                            On your birthday, I want you to know that you deserve all the happiness in the world. 
+                            I hope this year brings you joy, growth, amazing memories, and all the good things you've been dreaming of.
+                        </p>
+                        
+                        <p class="text">
+                            I made a song for you too! I hope you like it.
+                        </p>
+                        
+                        <p class="closing">With all my love,<br>Your Viewer/Friend</p>
+                    </div>
+                    
+                    <!-- Music Player -->
+                    <div class="music-player">
+                        <p class="music-label">Your Birthday Song 🎵</p>
+                        <div class="player-controls">
+                            <button class="play-btn" id="playBtn">
+                                <svg class="play-icon" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M8 5v14l11-7z"/>
+                                </svg>
+                                <svg class="pause-icon" viewBox="0 0 24 24" fill="currentColor" style="display: none;">
+                                    <path d="M6 4h4v16H6V4zm8 0h4v16h-4V4z"/>
+                                </svg>
+                            </button>
+                            <div class="progress-container">
+                                <div class="progress-bar" id="progressBar">
+                                    <div class="progress-fill" id="progressFill"></div>
+                                </div>
+                                <div class="time-display">
+                                    <span id="currentTime">0:00</span>
+                                    <span id="duration">6:10</span>
+                                </div>
+                            </div>
+                            <input type="range" class="volume-slider" id="volumeSlider" min="0" max="100" value="70">
+                        </div>
+                    </div>
+                    
+                    <audio id="audioPlayer" preload="metadata">
+                        <source src="New_Project.wav" type="audio/wav">
+                    </audio>
+                    
+                    <p class="footer">Made with love 💕</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
